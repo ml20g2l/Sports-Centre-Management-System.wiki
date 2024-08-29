@@ -48,6 +48,7 @@ Reflection on the TA's meeting (3.03.2023; 3:30pm)
 * Backlog, functionality is more important than design. Focus on priority 1 tasks.
 * Update all code with comments.
 * Implementation of tests.
+
 **Overall reflection and improvements for Sprint 2:**
 
 * We spent a lot of time on design and talking about our implementation instead of just working on the backlog and testing different options. This is also justifiable as we were new to a lot of concepts using Python flask and the databse.
